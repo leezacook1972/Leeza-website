@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Leeza Cook | Wedding & Event Violinist, Vocalist & Violin Tutor in Suffolk</title>
-  <meta name="description" content="Leeza Cook — professional violinist, vocalist and violin tutor based in Ipswich, Suffolk. Weddings, ceremonies, funerals and events across the UK. Listen and book online.">
+  <title>Leeza Cook | Violinist, Vocalist &amp; Violin Tutor in Suffolk</title>
+  <meta name="description" content="Leeza Cook — professional violinist, vocalist and violin tutor based in Ipswich. One-to-one violin lessons across Suffolk &amp; Norfolk, plus weddings and events UK-wide.">
   <link rel="canonical" href="https://www.leezacookviolinist.com/">
   <meta name="theme-color" content="#2a1830">
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Leeza Cook">
-  <meta property="og:title" content="Leeza Cook — Wedding & Event Violinist, Vocalist and Violin Tutor in Suffolk">
-  <meta property="og:description" content="Violin and Vocals for weddings, ceremonies, events and violin tutoring across Suffolk, Norfolk, Essex and the UK. Accepting bookings 2027 &amp; 2028.">
+  <meta property="og:title" content="Leeza Cook — Wedding &amp; Event Violinist, Vocalist and Violin Tutor in Suffolk">
+  <meta property="og:description" content="Violin and Vocals for weddings, ceremonies, events and one-to-one violin lessons across Suffolk, Norfolk, Essex and the UK. Accepting bookings 2027 &amp; 2028.">
   <meta property="og:image" content="https://www.leezacookviolinist.com/image/Leeza-004.png">
   <meta property="og:image:alt" content="Leeza Cook, violinist, vocalist and violin tutor">
   <meta property="og:url" content="https://www.leezacookviolinist.com/">
@@ -29,7 +29,7 @@
 
   <link rel="stylesheet" href="style.css">
 
-  <!-- Structured data: person, business, FAQ, next event -->
+  <!-- Structured data: person, business, FAQ -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -43,17 +43,25 @@
         "telephone": "+447872856888",
         "image": "https://www.leezacookviolinist.com/image/Leeza-004.png",
         "url": "https://www.leezacookviolinist.com/",
-        "knowsAbout": ["Violin", "Vocals", "Violin tuition", "Wedding music", "Ceremony music"]
+        "knowsAbout": [
+          "Violin",
+          "Vocals",
+          "Violin tuition",
+          "Violin lessons",
+          "Wedding music",
+          "Ceremony music"
+        ]
       },
       {
-        "@type": "LocalBusiness",
+        "@type": ["LocalBusiness", "MusicGroup"],
         "@id": "https://www.leezacookviolinist.com/#business",
-        "name": "Leeza Cook — Violinist & Vocalist",
+        "name": "Leeza Cook — Violinist, Vocalist & Violin Tutor",
+        "description": "Professional violinist, vocalist and one-to-one violin tutor based in Ipswich, offering mobile violin lessons across Suffolk and Norfolk and live wedding and event music across the UK.",
         "url": "https://www.leezacookviolinist.com/",
         "image": "https://www.leezacookviolinist.com/image/Leeza-004.png",
         "telephone": "+447872856888",
         "email": "mailto:leezacookviolinist@gmail.com",
-        "priceRange": "££",
+        "priceRange": "£25 - £600",
         "founder": { "@id": "https://www.leezacookviolinist.com/#leeza" },
         "address": {
           "@type": "PostalAddress",
@@ -62,29 +70,38 @@
           "addressCountry": "GB"
         },
         "areaServed": [
+          { "@type": "City", "name": "Ipswich" },
           { "@type": "AdministrativeArea", "name": "Suffolk" },
           { "@type": "AdministrativeArea", "name": "Norfolk" },
           { "@type": "AdministrativeArea", "name": "Essex" },
           { "@type": "Country", "name": "United Kingdom" }
-        ]
-      },
-      {
-        "@type": "Event",
-        "name": "The Swan — Festive Performance",
-        "startDate": "2026-12-24T20:00",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "location": {
-          "@type": "Place",
-          "name": "The Swan",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Little Waldingfield",
-            "addressRegion": "Suffolk",
-            "addressCountry": "GB"
-          }
-        },
-        "performer": { "@id": "https://www.leezacookviolinist.com/#leeza" },
-        "image": "https://www.leezacookviolinist.com/image/SwanFestive.jpg"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Violin Tuition & Live Performance Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "One-to-One Violin Tuition & Lessons",
+                "description": "Tailored beginner to intermediate violin lessons for all ages in Ipswich and mobile across Suffolk and Norfolk."
+              },
+              "price": "25.00",
+              "priceCurrency": "GBP"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Wedding & Event Violinist and Vocalist",
+                "description": "Solo violin, vocals, and Whistler's Mother duo performances for weddings, ceremonies, funerals, and private events."
+              },
+              "price": "250.00",
+              "priceCurrency": "GBP"
+            }
+          ]
+        }
       },
       {
         "@type": "FAQPage",
@@ -94,7 +111,7 @@
             "name": "Which songs can you arrange?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Special songs can be arranged just for your day, from timeless classics to modern favourites. Advance notice is recommended for custom requests."
+              "text": "Special songs can be arranged just for your day — from timeless classics to modern favourites. Advance notice is recommended for custom requests."
             }
           },
           {
@@ -110,7 +127,7 @@
             "name": "How far ahead should I book?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Typically 6–12 months ahead. Short-notice bookings are considered, and you can check live availability on the booking calendar."
+              "text": "Typically 6–12 months ahead. Short-notice bookings are considered — and you can check live availability on the booking calendar below."
             }
           },
           {
@@ -118,15 +135,15 @@
             "name": "Do you teach violin?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. One-to-one violin lessons for all ages, beginners to intermediate levels. £25 per 30-minute lesson, or 4 x 30-minute lessons for £90. Mobile tutoring across Suffolk and parts of Norfolk."
+              "text": "Yes — one-to-one violin lessons for all ages, beginners to intermediate levels. £25 per 30-minute lesson, or 4 × 30-minute lessons for £90, with mobile tutoring across Suffolk and parts of Norfolk."
             }
           },
           {
             "@type": "Question",
-            "name": "How do bookings get confirmed?",
+            "name": "How does booking get confirmed?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Enquire with your requirements, receive a bespoke quote and consultation, then confirm with a formal contract."
+              "text": "Enquire with your requirements, receive a bespoke quote and consultation, then confirm your date with a formal contract."
             }
           }
         ]
@@ -135,6 +152,7 @@
   }
   </script>
 </head>
+
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
