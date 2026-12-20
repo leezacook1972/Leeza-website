@@ -263,24 +263,9 @@ p + p { margin-top: 1rem; }
 .trust-item span { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--champagne-soft); }
 
 /* --- 7. About --- */
-.about-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.about-layout { max-width: 68ch; }
 .about-content h2 { margin-bottom: 1.5rem; }
-.about-image-wrap { position: relative; }
-.about-frame {
-  border-radius: 180px 180px 16px 16px;
-  overflow: hidden;
-  border: 1px solid var(--champagne);
-  box-shadow: var(--shadow);
-  aspect-ratio: 4 / 5;
-  background: var(--ivory-2);
-}
-.about-frame img { width: 100%; height: 100%; object-fit: cover; }
-.about-caption {
-  display: flex; justify-content: space-between; gap: 1rem;
-  margin-top: .9rem; padding: .65rem .25rem 0;
-  border-top: 1px solid var(--line);
-  font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: var(--body);
-}
+.about-content p { font-size: 1.06rem; }
 
 /* --- 8. Services --- */
 .pricing-strip {
@@ -640,8 +625,7 @@ textarea.form-input { resize: vertical; min-height: 120px; }
 @media (max-width: 900px) {
   .nav-links { display: none; }
   .mobile-menu-btn { display: inline-flex; }
-  .about-grid, .duo-grid, .split-grid, .contact-grid { grid-template-columns: 1fr; }
-  .about-image-wrap { max-width: 440px; margin: 0 auto; }
+  .duo-grid, .split-grid, .contact-grid { grid-template-columns: 1fr; }
   .duo-media { order: -1; }
   .steps { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; gap: 1.5rem; }
@@ -685,3 +669,4 @@ textarea.form-input { resize: vertical; min-height: 120px; }
   .reviews-track { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
